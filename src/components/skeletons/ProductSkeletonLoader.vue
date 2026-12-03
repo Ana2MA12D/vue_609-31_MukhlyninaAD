@@ -1,6 +1,6 @@
 <template>
   <div class="max-w-sm rounded-xl animate-pulse">
-    <div class="h-48 w-full rounded-lg bg-slate-200 mb-4"></div>
+    <div class="h-36 sm:h-48 w-full rounded-lg bg-slate-200 mb-4"></div>
 
     <div class="h-6 w-3/4 rounded bg-slate-200 mb-2.5"></div>
 

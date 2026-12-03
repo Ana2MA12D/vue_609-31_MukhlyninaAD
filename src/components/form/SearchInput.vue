@@ -38,34 +38,22 @@ const clearSearch = () => {
     emit("update:modelValue", "");
 };
 </script>
-
 <template>
     <div
-        class="flex items-center border px-3 gap-2 bg-white border-gray-500/30 h-[52px] rounded-md">
+        class="flex items-center border px-3 gap-2 bg-white border-gray-500/30 h-11 sm:h-[52px] rounded-md w-full min-w-0">
         <svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="20"
-    height="20"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    class="text-gray-400 shrink-0"
->
-    <circle cx="11" cy="11" r="8" />
-    <path d="m21 21-4.3-4.3" />
-        </svg>
+            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" class="text-gray-400 shrink-0">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" /></svg>
         <input
             v-model="inputQuery"
             type="text"
             placeholder="Поиск товаров"
-            class="w-full h-full outline-none text-gray-500 placeholder-gray-500 text-sm"
-        />
+            class="w-full min-w-0 h-full outline-none text-gray-500 placeholder-gray-500 text-sm"/>
         <button
             v-if="inputQuery"
-            class="cursor-pointer"
+            class="cursor-pointer shrink-0"
             @click="clearSearch">
             &times;
         </button>
