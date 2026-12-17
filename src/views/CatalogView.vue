@@ -79,7 +79,6 @@ const filteredProducts = computed(() => {
   return result;
 });
 </script>
-
 <template>
   <main class="pt-6 sm:pt-8 lg:pt-10">
     <div class="flex flex-col gap-3 lg:flex-row lg:justify-between">
